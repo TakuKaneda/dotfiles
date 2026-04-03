@@ -10,8 +10,8 @@ fi
 # Brew packages
 brew install go gh fzf zoxide starship
 
-# Nerd Font (for starship prompt)
-brew install --cask font-hack-nerd-font
+# Brew casks
+brew install --cask visual-studio-code font-hack-nerd-font
 
 # Oh My Zsh
 if [ ! -d "$HOME/.oh-my-zsh" ]; then
